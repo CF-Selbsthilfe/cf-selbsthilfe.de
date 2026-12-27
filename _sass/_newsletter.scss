@@ -4,12 +4,64 @@ h4.newsletter-title {
     text-align: center;
 }
 
-h4.newsletter {
-    color: $cf-blue;
-}
+.cf-newsletter {
+    line-height: 1.6;
 
-div.newsletter-img {
-    max-width: 400px;
+    h3.newsletter-title {
+        margin: 0.5rem 0;
+    }
+
+    h4.newsletter-title {
+        margin: 0.25rem 0 1.5rem;
+    }
+
+    h4.newsletter {
+        color: $cf-blue;
+        margin: 1.75rem 0 0.75rem;
+    }
+
+    h5 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    .newsletter-subheading {
+        display: block;
+        margin: 1.25rem 0 0.25rem;
+        font-size: 1.05rem;
+    }
+
+    b.cf-bold {
+        color: $cf-blue;
+    }
+
+    .newsletter-divider {
+        border: 0;
+        border-top: 1px solid rgba($cf-blue, 0.3);
+        margin: 1.5rem 0;
+        opacity: 1;
+    }
+
+    figure {
+        margin: 1.25rem auto;
+        text-align: center;
+    }
+
+    figure img {
+        max-width: 100%;
+        max-height: 400px;
+        height: auto;
+        width: auto;
+    }
+
+    figure img.newsletter-image--compact {
+        max-height: 200px;
+    }
+
+    .newsletter-img {
+        max-width: 400px;
+    }
+
 }
 
 a.newsletter-btn {
@@ -22,4 +74,9 @@ a.newsletter-btn {
     color: #fff;
     text-align: center;
     text-decoration: none;
+
+    &:focus-visible {
+        outline: 2px solid $cf-blue;
+        outline-offset: 3px;
+    }
 }

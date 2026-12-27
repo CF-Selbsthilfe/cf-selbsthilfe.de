@@ -264,14 +264,19 @@ a.cf-a:hover {
     text-decoration: underline;
 }
 
-a.cf-a-highlight {
+a.cf-a-blue {
     color: $cf-blue;
     text-decoration: underline;
 }
 
-a.cf-a-highlight:hover {
+a.cf-a-blue:hover {
     color: $cf-blue-hover;
     text-decoration: underline;
+}
+
+a.cf-a-blue:focus-visible {
+    outline: 2px solid $cf-blue;
+    outline-offset: 3px;
 }
 
 li.cf-post-category {

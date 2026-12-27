@@ -24,24 +24,25 @@ Viele Grüße von der CF-Selbsthilfe und dem Patientenbeirat Frankfurt
 <h4 class="newsletter">Aktuelles</h4>
 <h5>Neues aus den Ambulanzen</h5>
 
-<b>Neue Kontaktadresse zur Erwachsenen-Ambulanz</b><br>
-Seit dem 17.09.2025 ist die Erwachsenen-Ambulanz über <a href="mailto:pneumologie@unimedizin-ffm.de">pneumologie@unimedizin-ffm.de</a> zu erreichen.
+<h5 class="newsletter-subheading">Neue Kontaktadresse zur Erwachsenen-Ambulanz</h5>
+Seit dem 17.09.2025 ist die Erwachsenen-Ambulanz über <a class="cf-a-blue" href="mailto:pneumologie@unimedizin-ffm.de">pneumologie@unimedizin-ffm.de</a> zu erreichen.
 
-<u>Wichtig: Bitte habt etwas Geduld!</u> Die Bearbeitungszeit der E-Mails in beiden Ambulanzen kann bis zu 7 Tagen dauern. Sie werden nach Dringlichkeit bearbeitet. Um Doppelungen zu vermeiden, braucht es keinen zusätzlichen Anruf. Reicht Rezeptwünsche rechtzeitig, also mit ca. 14 Tagen Vorlauf, ein.
+<h5 class="newsletter-subheading">Wichtig: Bitte habt etwas Geduld!</h5>
+Die Bearbeitungszeit der E-Mails in beiden Ambulanzen kann bis zu 7 Tagen dauern. Sie werden nach Dringlichkeit bearbeitet. Um Doppelungen zu vermeiden, braucht es keinen zusätzlichen Anruf. Reicht Rezeptwünsche rechtzeitig, also mit ca. 14 Tagen Vorlauf, ein.
 
-<b>Apropos Rezeptwünsche</b><br>
-Bitte verwendet für Rezeptbestellungen das folgenden Formular und gebt die genaue Angabe der gewünschten Medikamente (Medikamentenname, Darreichung, Dosierung, Packungsgröße) an. Das erleichert den Mitarbeitenden in der Kinder- und Erwachsenen-Ambulanz die Arbeit und beschleunigt die Rezepterstellung. Hier findet ihr das <a class="cf-link" href="{{ "/assets/downloads/Rezeptbestellung.docx" | relative_url }}">Formular</a>.
+<h5 class="newsletter-subheading">Apropos Rezeptwünsche</h5>
+Bitte verwendet für Rezeptbestellungen das folgende Formular und gebt die genaue Angabe der gewünschten Medikamente (Medikamentenname, Darreichung, Dosierung, Packungsgröße) an. Das erleichtert den Mitarbeitenden in der Kinder- und Erwachsenen-Ambulanz die Arbeit und beschleunigt die Rezepterstellung. Hier findet ihr das <a class="cf-a-blue" href="{{ "/assets/downloads/Rezeptbestellung.docx" | relative_url }}">Rezeptbestellungs-Formular (DOCX)</a>.
 
-<b>Physiotherapie</b><br>
+<h5 class="newsletter-subheading">Physiotherapie</h5>
 Michael Renke arbeitet derzeit alleine als Physiotherapeut für die Ambulanz. Die zweite Stelle ist nach wie vor unbesetzt. Macht also gerne Werbung :) Kontakt zu Michael könnt ihr über die 01578-5169883 aufnehmen.
 
-<b>Zur Zeit keine psychologische Betreuung im CF-Zentrum</b><br>
-Auf unbestimmte Zeit kann leider keine psychologische Betreuung im CF-Zentrum stattfinden. Ihr könnt euch bei Bedarf aber an die psychologische Betreuung des Muko e.V. wenden (für begrenzte Begleitung, 1-5 Gespräche). Findet weitere Informationen unter folgendem <a href="https://www.muko.info/was-wir-tun/beratung-und-unterstuetzung/psychologische-beratung">Link</a>.
+<h5 class="newsletter-subheading">Zur Zeit keine psychologische Betreuung im CF-Zentrum</h5>
+Auf unbestimmte Zeit kann leider keine psychologische Betreuung im CF-Zentrum stattfinden. Ihr könnt euch bei Bedarf aber an die psychologische Betreuung des Muko e.V. wenden (für begrenzte Begleitung, 1-5 Gespräche). Weitere Informationen findet ihr auf der <a class="cf-a-blue" href="https://www.muko.info/was-wir-tun/beratung-und-unterstuetzung/psychologische-beratung">Website zur psychologischen Beratung</a>.
 
-<b>Diabetes-Ambulanz der Uniklinik</b><br>
+<h5 class="newsletter-subheading">Diabetes-Ambulanz der Uniklinik</h5>
 Seit 01.11.2025 wird die Diabetes-Ambulanz von Dr. Ute Boczek und Dr. Maximilian Mingram betreut. Die Telefonnummern sind geblieben.
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <div class="container text-left">
 <div class="row">
@@ -49,7 +50,6 @@ Seit 01.11.2025 wird die Diabetes-Ambulanz von Dr. Ute Boczek und Dr. Maximilian
 <figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/newsletter/mukome.jpeg" | relative_url }}"
      class="figure-img img-fluid rounded"
-     style="max-height:400px"
      alt="Bild: MUKOme Werbung des Muko e.V."
      >
 </figure>
@@ -57,9 +57,8 @@ Seit 01.11.2025 wird die Diabetes-Ambulanz von Dr. Ute Boczek und Dr. Maximilian
 
 <div class="col-md" style="padding-bottom:1em; padding-left:0">
 <h4 class="newsletter">Wissenswert</h4>
-<b>Kennt ihr schon MUKOweb?</b><br>
-<b>Kennt ihr schon MUKOme?</b><br>
-<br>
+<h5 class="newsletter-subheading">Kennt ihr schon MUKOweb?</h5>
+<h5 class="newsletter-subheading">Kennt ihr schon MUKOme?</h5>
 "In unserem Patientenportal MUKOme gibt es etwas Neues! Ab sofort könnt Ihr dort – neben Euren eigenen Gesundheitsdaten – ganz interaktiv auch die Zahlen, Daten und Fakten aus dem Deutschen Mukoviszidose-Register direkt einsehen – inklusive erklärender Texte.
 </div>
 </div>
@@ -71,9 +70,9 @@ Dazu haben wir noch ein paar weitere Verbesserungen an MUKOme vorgenommen: Die n
 
 Ihr seid noch nicht in MUKOme dabei? Sprecht Euren behandelnden Arzt darauf an. Er kann Euch zu MUKOme einladen – anschließend erhaltet Ihr den Bestätigungslink ganz einfach per E-Mail."
 
-<a href="https://www.instagram.com/p/DUXVSqRigAZ">Hier geht's zum Instagram-Beitrag des Muko e.V.</a>
+<a class="cf-a-blue" href="https://www.instagram.com/p/DUXVSqRigAZ">MUKOme-Beitrag auf Instagram ansehen</a>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <div class="container text-left">
 <div class="row">
@@ -90,10 +89,9 @@ Turnusgemäß wurden dabei auch Vorstandswahlen durchgeführt – mit dem Ergebn
 </div>
 
 <div class="col-md-3">
-<figure class="figure d-block text-center mx-auto" style="max-height: 200px;">
+<figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/posts/neudiagnosesets.jpeg" | relative_url }}"
-     class="figure-img img-fluid rounded"
-     style="max-height:200px;"
+     class="figure-img img-fluid rounded newsletter-image--compact"
      alt="Bild: Dr. Olaf Eickmeier und Helen Charis Nöth"
      >
 </figure>
@@ -105,25 +103,25 @@ Der anschließende Vortrag von Dr. Olaf Eickmeier bot einen hochinteressanten Ei
 
 (Bericht Micha Häckel, Vorsitzender CF-Selbsthilfe e.V.)
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Links</h4>
 
-<b>Mehr zu ähnlichen Themen erfahren?</b><br>
+<h5 class="newsletter-subheading">Mehr zu ähnlichen Themen erfahren?</h5>
 <ul>
-     <li><a class="cf-link" href="https://muko.info">Muko e.V.</a></li>
-     <li>Informationen, gesammelt von Thomas Malenke (Anfrage per <a class="cf-link" href="mailto:thomas.malenke@gmx.net">Mail</a>)</li>
+     <li><a class="cf-a-blue" href="https://muko.info">Muko e.V.</a></li>
+     <li>Informationen, gesammelt von Thomas Malenke (Anfrage per <a class="cf-a-blue" href="mailto:thomas.malenke@gmx.net">Mail</a>)</li>
 </ul>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Feedback</h4>
-<b>Habt ihr Fragen oder Anregungen?</b><br>
+<h5 class="newsletter-subheading">Habt ihr Fragen oder Anregungen?</h5>
 Gebt uns gerne Rückmeldung auf den Newsletter. Was würde euch interessieren? Habt ihr auch einen Gruß aus der Praxis?
 
-Mail an: <a class="cf-link" href="mailto:{{ site.email_beirat }}">{{ site.email_beirat }}</a>
+Mail an: <a class="cf-a-blue" href="mailto:{{ site.email_beirat }}">{{ site.email_beirat }}</a>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Newsletter-Anmeldung</h4>
 

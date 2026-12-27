@@ -21,8 +21,7 @@ Ausgabe Nr. 4 des Newsletters CF-Update ist online. Die Infektsaison ist in voll
 Informiert euch hier über Neuigkeiten aus dem CF-Selbsthilfeverein Frankfurt, den CF-Ambulanzen Frankfurt und dem Patientenbeirat. Abonniert den Newsletter gerne über den Link am Ende der Mail.<br>
 <figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/newsletter/stars.jpeg" | relative_url }}"
-     class="figure-img img-fluid rounded"
-     style="max-height:200px"
+     class="figure-img img-fluid rounded newsletter-image--compact"
      alt="Drei blaue Sterne">
 </figure>
 <b class="cf-bold">Herzliche Grüße mit guten Wünschen für die Weihnachtszeit und einen fröhlichen Jahreswechsel in ein behütetes neues Jahr!</b><br>
@@ -31,86 +30,81 @@ von der CF-Selbsthilfe und dem Patientenbeirat Frankfurt
 <h4 class="newsletter">Aktuelles</h4>
 <h5>Neues aus den Ambulanzen</h5>
 
-<b>Wiedervorstellungstermine und Jahresuntersuchung Erwachsenen-Ambulanz</b><br>
+<h5 class="newsletter-subheading">Wiedervorstellungstermine und Jahresuntersuchung Erwachsenen-Ambulanz</h5>
 Dr. med. Julius Kohlhäufl, Leitung der Erwachsenen-Ambulanz, hat im Gespräch mit dem Patientenbeirat betont, wie wichtig die Wahrnehmung der Wiedervorstellungstermine und der Jahresuntersuchung sind. Sie dienen dazu, in der Routine und auch bei gutem Gesundheitszustand im Kontakt zu bleiben.<br>
 Vor allem kurzfristig abgesagte Jahresuntersuchungen sind schwierig neu zu planen und brauchen wieder Zeit in der Koordination.<br>
 Wichtig zu wissen: Ein CT ist nicht mehr Standard im Rahmen der Jahresuntersuchung und wird individuell für Patientinnen und Patienten eingeplant. Außerdem werden Arztbriefe nur noch zur Jahresuntersuchung ausgestellt. Bei Änderungen in der Therapie wird ein neuer Brief erstellt. Arztbriefe können auf Anfrage ausgedruckt werden, beispielsweise für Anträge.
 
-<br>
-<b>Planung Rezeptwünsche</b><br>
+<h5 class="newsletter-subheading">Planung Rezeptwünsche</h5>
 Bitte plant eure Medikamente bis zum Ambulanz-Termin so, dass ihr bei eurem Besuch in der Ambulanz neue Rezepte mitnehmen könnt – als eRezept und auch als Papierrezept. Auf die Umstellung von Medikamenten kann so schneller reagiert und Rezepte können passend ausgestellt werden.<br>
-Nutzt in der Erwachsenen- und Kinder-Ambulanz für Rezeptbestellungen das folgende <a class="cf-link" href="{{ "/assets/downloads/Rezeptbestellung.docx" | relative_url }}">Formular</a> unter Angabe von Medikamentenname, Darreichung, Dosierung und Packungsgröße. Das erleichtert und beschleunigt die Rezepterstellung und kann Fehler reduzieren. In der Kinder-Ambulanz sind noch keine eRezepte möglich.
+Nutzt in der Erwachsenen- und Kinder-Ambulanz für Rezeptbestellungen das folgende <a class="cf-a-blue" href="{{ "/assets/downloads/Rezeptbestellung.docx" | relative_url }}">Rezeptbestellungs-Formular (DOCX)</a> unter Angabe von Medikamentenname, Darreichung, Dosierung und Packungsgröße. Das erleichtert und beschleunigt die Rezepterstellung und kann Fehler reduzieren. In der Kinder-Ambulanz sind noch keine eRezepte möglich.
 
-<br>
-<b>Kontaktadressen CF-Ambulanz</b><br>
-Die Erwachsenen-Ambulanz ist über <a href="mailto:pneumologie@unimedizin-ffm.de">pneumologie@unimedizin-ffm.de</a> zu erreichen.<br>
-Die Kinder-Ambulanz ist über <a href="mailto:CF-Kinder@unimedizin-ffm.de">CF-Kinder@unimedizin-ffm.de</a> zu erreichen.<br>
+<h5 class="newsletter-subheading">Kontaktadressen CF-Ambulanz</h5>
+Die Erwachsenen-Ambulanz ist über <a class="cf-a-blue" href="mailto:pneumologie@unimedizin-ffm.de">pneumologie@unimedizin-ffm.de</a> zu erreichen.<br>
+Die Kinder-Ambulanz ist über <a class="cf-a-blue" href="mailto:CF-Kinder@unimedizin-ffm.de">CF-Kinder@unimedizin-ffm.de</a> zu erreichen.<br>
 Bitte habt Geduld! Die Bearbeitungszeit der E-Mails in beiden Ambulanzen kann bis zu 7 Tage dauern. Sie werden nach Dringlichkeit bearbeitet. Um Doppelungen zu vermeiden, braucht es keinen zusätzlichen Anruf. Reicht Rezeptwünsche rechtzeitig, also mit ca. 14 Tagen Vorlauf, ein.
 
-<br>
-<b>Weiterhin keine psychologische Betreuung im CF-Zentrum</b><br>
-Frau Gardecki ist in Elternzeit, sodass keine psychologische Betreuung im CF-Zentrum stattfindet. Ihr könnt euch bei Bedarf aber an die psychologische Betreuung des Muko e.V. wenden (für begrenzte Begleitung, 1–5 Gespräche). Findet weitere Informationen auf der <a class="cf-link" href="https://www.muko.info/was-wir-tun/beratung-und-unterstuetzung/psychologische-beratung">Website des Muko e.V.</a>.
+<h5 class="newsletter-subheading">Weiterhin keine psychologische Betreuung im CF-Zentrum</h5>
+Frau Gardecki ist in Elternzeit, sodass keine psychologische Betreuung im CF-Zentrum stattfindet. Ihr könnt euch bei Bedarf aber an die psychologische Betreuung des Muko e.V. wenden (für begrenzte Begleitung, 1–5 Gespräche). Findet weitere Informationen auf der <a class="cf-a-blue" href="https://www.muko.info/was-wir-tun/beratung-und-unterstuetzung/psychologische-beratung">Website des Muko e.V.</a>.
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Rückblick auf den Festakt</h4>
 <h5 class="newsletter">60 Jahre Mukoviszidoseversorgung in Frankfurt am Main</h5>
 
-Lest <a class="cf-link" href="{{ "/assets/downloads/60_Jahre_CF-Vesorgung_Artikel_aus_der_Synapse.pdf" | relative_url }}">hier</a> den Rückblick aus der Synapse auf den Festakt zum Jubiläum.
+Lest den <a class="cf-a-blue" href="{{ "/assets/downloads/60_Jahre_CF-Vesorgung_Artikel_aus_der_Synapse.pdf" | relative_url }}">Rückblick in der Synapse auf den Festakt (PDF)</a>.
 
 <figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/newsletter/60.jpeg" | relative_url }}"
-     class="figure-img img-fluid rounded"
-     style="max-height:200px"
+     class="figure-img img-fluid rounded newsletter-image--compact"
      alt="Die Zahl 60">
 </figure>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Wissenswert</h4>
+
+<h5 class="newsletter">MUKOme</h5>
 
 <figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/newsletter/mukome.jpeg" | relative_url }}"
      class="figure-img img-fluid rounded"
-     style="max-height:400px"
      alt="Bild: MUKOme Werbung des Muko e.V."
      >
 </figure>
 
-<h5 class="newsletter">MUKOme</h5>
+Über das Online-Portal MUKOme können Menschen mit Mukoviszidose und/oder ihre Sorgeberechtigten die im Register gespeicherten individuellen Gesundheitsdaten direkt einsehen. Das ermöglicht einen ganz persönlichen Überblick über den eigenen Gesundheitszustand. Weitere Informationen findet ihr auf der <a class="cf-a-blue" href="https://www.muko.info/was-wir-tun/register/patienten-und-angehoerige/mukome">MUKOme-Informationsseite des Muko e.V.</a><br>
 
-Über das Online-Portal MUKOme können Menschen mit Mukoviszidose und/oder ihre Sorgeberechtigten die im Register gespeicherten individuellen Gesundheitsdaten direkt einsehen. Das ermöglicht einen ganz persönlichen Überblick über den eigenen Gesundheitszustand. Weitere Informationen zu MUKOme und zur Teilnahme findet ihr auf <a class="cf-link" href="https://www.muko.info/was-wir-tun/register/patienten-und-angehoerige/mukome">dieser Website</a> des Muko e.V.<br>
+Oder schaut euch das <a class="cf-a-blue" href="https://www.instagram.com/reel/DNAF8qpiCvd/">MUKOme-Info-Video auf Instagram</a> an.<br>
 
-Oder schaut euch <a class="cf-link" href="https://www.instagram.com/reel/DNAF8qpiCvd/">hier</a> ein Info-Video auf Instagram an, was mit MUKOme möglich ist.<br>
+Für die Teilnahme bei MUKOme müsst ihr beim nächsten Ambulanztermin die <b class="cf-bold">neue Einwilligungserklärung 2025</b> unterschreiben. Lest vorab die <a class="cf-a-blue" href="{{ "/assets/downloads/2025_03_01_Patienteninformation_Einwilligungserklärung_Patienten_DMR_2.1.pdf" | relative_url }}">Patienteninformation zur Einwilligungserklärung (PDF)</a>. Die Einwilligungserklärung 2025 gilt sowohl für die Teilnahme am Deutschen Mukoviszidose-Register als auch für MUKOme.
 
-Für die Teilnahme bei MUKOme müsst ihr beim nächsten Ambulanztermin die <b class="cf-bold">neue Einwilligungserklärung 2025</b> unterschreiben. Schaut <a class="cf-link" href="{{ "/assets/downloads/2025_03_01_Patienteninformation_Einwilligungserklärung_Patienten_DMR_2.1.pdf" | relative_url }}">hier</a> schon mal rein. Die Einwilligungserklärung 2025 gilt sowohl für die Teilnahme am Deutschen Mukoviszidose-Register als auch für MUKOme.
-
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Links</h4>
 
-<b>Mehr zu ähnlichen Themen erfahren?</b><br>
+<h5 class="newsletter-subheading">Mehr zu ähnlichen Themen erfahren?</h5>
 <ul>
-     <li><a class="cf-link" href="https://muko.info">Muko e.V.</a></li>
-     <li>Informationen, gesammelt von Thomas Malenke (<a class="cf-link" href="mailto:thomas.malenke@gmx.net">Anfrage per Mail</a>)</li>
-     <li>Das ist euer Frankfurter <a class="cf-link" href="{{ "assets/img/newsletter/PatientenbeiratFFM.jpg" | relative_url }}">Patientenbeirat</a></li>
-     <li>Die letzten Ausgaben findet ihr unter <a class="cf-link" href="{{ "/beitraege" | relative_url }}">Beiträge CF-Selbsthilfe</a></li>
+     <li><a class="cf-a-blue" href="https://muko.info">Muko e.V.</a></li>
+     <li>Informationen, gesammelt von Thomas Malenke (<a class="cf-a-blue" href="mailto:thomas.malenke@gmx.net">Anfrage per Mail</a>)</li>
+     <li>Das ist euer Frankfurter <a class="cf-a-blue" href="{{ "assets/img/newsletter/PatientenbeiratFFM.jpg" | relative_url }}">Patientenbeirat</a></li>
+     <li>Die letzten Ausgaben findet ihr unter <a class="cf-a-blue" href="{{ "/beitraege" | relative_url }}">Beiträge CF-Selbsthilfe</a></li>
 </ul>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Sicherheits-Hinweis</h4>
 Wir wurden darüber informiert, dass es einen Cyberangriff auf unseren Newsletter-Anbieter CleverReach gab. CleverReach hat entsprechende Sicherheitsmaßnahmen getroffen. In einzelnen Fällen können E-Mail-Adressen von Empfängern betroffen sein. Weitere Daten (wie z. B. Vor- und Nachname) sind nicht betroffen. Bitte prüft eingehende E-Mails kritisch.
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Feedback</h4>
-<b>Habt ihr Fragen oder Anregungen?</b><br>
+<h5 class="newsletter-subheading">Habt ihr Fragen oder Anregungen?</h5>
 Gebt uns gerne Rückmeldung auf den Newsletter. Was würde euch interessieren?
 
-Mail an: <a class="cf-link" href="mailto:{{ site.email_beirat }}">{{ site.email_beirat }}</a>
+Mail an: <a class="cf-a-blue" href="mailto:{{ site.email_beirat }}">{{ site.email_beirat }}</a>
 
-<hr style="border: 1px solid black; margin: 0.5rem 0;">
+<hr class="newsletter-divider">
 
 <h4 class="newsletter">Newsletter-Anmeldung</h4>
 
@@ -124,7 +118,6 @@ oder diesen QR-Code scannen:
 <figure class="figure d-block text-center mx-auto">
 <img src="{{ "assets/img/newsletter/qr_code_anmeldung.png" | relative_url }}"
      class="figure-img img-fluid rounded"
-     style="max-height:400px"
      alt="QR-Code zur Anmeldung Newsletter CF-Update"
      >
 </figure>
